@@ -5,8 +5,8 @@ Mathematics & Psychology @ Korea University
 A math student with a deep interest in finance. I read finance papers, rebuild their results on real data, and write up what holds and what doesn't — with a focus on market microstructure, intraday dynamics, and prediction markets.
 
 ### Activities
-- **FBA** — inter-university society for financial engineering & quant
-- **Find-A (Find Alpha)** — inter-university society for financial engineering & quant
+- **FBA** — Society for financial engineering & quant
+- **Find-α** — Society for financial engineering & quant
 
 ### Certifications
 In progress — targeting H1 2027.
