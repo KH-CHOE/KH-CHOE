@@ -8,9 +8,6 @@ A math student with a deep interest in finance. I read finance papers, rebuild t
 - **FBA** — Society for financial engineering & quant
 - **Find-α** — Society for financial engineering & quant
 
-### Certifications
-In progress — targeting H1 2027.
-
 ### Projects
 Coming soon: paper replications, a backtesting toolkit, and a Korea Investment & Securities (KIS) API client.
 
