@@ -4,7 +4,7 @@ Mathematics & Psychology @ Korea University
 
 A math student with a deep interest in finance. I read finance papers, rebuild their results on real data, and write up what holds and what doesn't — with a focus on market microstructure, intraday dynamics, and prediction markets.
 
-### Activities
+### Past Activities
 - **FBA** — Society for financial engineering & quant
 - **Find-α** — Society for financial engineering & quant
 
@@ -19,4 +19,4 @@ Paper reviews, math notes, and essays (Korean) → [velog.io/@zerotaindew](https
 
 ---
 
-고려대학교 수학과·심리학부에 재학 중이며, 수학을 공부하면서 금융에 관심이 많습니다. 금융공학·퀀트 연합 학회 FBA와 Find-A에서 활동했습니다. 금융 논문을 읽고 실제 데이터로 결과를 재현해 보며 결과를 글로 정리해 블로그에 배포하고 있습니다. 관심 분야는 시장 미시구조, 장중 가격 움직임, 예측시장 등입니다. 블로그 글은 [벨로그](https://velog.io/@zerotaindew)에 올립니다.
+고려대학교 수학과·심리학부에 재학 중이며, 수학을 공부하면서 금융에 관심이 많습니다. 금융공학·퀀트 연합 학회 FBA와 Find-α에서 활동했습니다. 금융 논문을 읽고 실제 데이터로 결과를 재현해 보며 결과를 글로 정리해 블로그에 배포하고 있습니다. 관심 분야는 시장 미시구조, 장중 가격 움직임, 예측시장 등입니다. 블로그 글은 [벨로그](https://velog.io/@zerotaindew)에 올립니다.
