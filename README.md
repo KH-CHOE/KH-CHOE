@@ -12,7 +12,7 @@ A math student with a deep interest in finance. I read finance papers, rebuild t
 Coming soon: paper replications, a backtesting toolkit, and a Korea Investment & Securities (KIS) API client.
 
 ### Writing
-Paper reviews, math notes, and essays (Korean) → [velog.io/@zerotaindew](https://velog.io/@zerotaindew)
+Paper reviews, study notes (Korean) → [velog.io/@zerotaindew](https://velog.io/@zerotaindew)
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/kanghyeon-choe-8222912aa/)
